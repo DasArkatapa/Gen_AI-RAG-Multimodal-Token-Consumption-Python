@@ -1,0 +1,4 @@
+# Environment files may contain API keys and local configuration.
+.env
+.env.*
+!.env.example
